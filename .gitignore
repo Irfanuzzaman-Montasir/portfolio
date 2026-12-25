@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build output
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel
+.vercel
+
+# Keep raw source copies out of GitHub if you only want optimized /public assets committed:
+# (Uncomment below if you want a leaner repo; assets are already copied into /public/)
+# /Certificates/
+# /Formal Portrait Cutout.png
+# /Irfanuzzaman Montasir.jpg
+# /Irfanuzzaman_Montasir_CV.pdf

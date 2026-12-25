@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#1A1A19"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="500" fill="#F7F6F2" letter-spacing="-0.5">IM</text>
+  <rect x="18" y="49" width="28" height="2" fill="#5FA39E"/>
+</svg>
