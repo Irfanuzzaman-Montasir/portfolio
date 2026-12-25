@@ -80,7 +80,23 @@ export function HomePage() {
               </h1>
 
               <p className="mt-5 max-w-xl text-[16px] leading-[1.7] text-muted">
-                {PROFILE.heroIntro}
+                Computer Science and Engineering graduate (Major in Data Science) with a strong foundation in{' '}
+                <span className="font-semibold text-ink underline decoration-[#38BDF8] decoration-2 underline-offset-4">
+                  Data Analytics
+                </span>{' '}
+                and AI/ML. I build{' '}
+                <span className="font-semibold text-ink underline decoration-[#FBBF24] decoration-2 underline-offset-4">
+                  Power BI
+                </span>{' '}
+                and{' '}
+                <span className="font-semibold text-ink underline decoration-[#34D399] decoration-2 underline-offset-4">
+                  Excel dashboards
+                </span>
+                , benchmark{' '}
+                <span className="font-semibold text-ink underline decoration-[#A855F7] decoration-2 underline-offset-4">
+                  machine learning models
+                </span>
+                , and engineer full-stack software grounded in clean data.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
